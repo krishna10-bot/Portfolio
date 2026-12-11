@@ -44,10 +44,10 @@ export const focus = [
 
 export const projects = [
   {
-    title: "Project One",
-    description: "Login Page Manual Testing",
-    tech: ["React", "Vite"],
-    link: "https://github.com/krishna10-bot/qa-manual-testing",
+    title: "ServeIQ Nepal Web Application Testing",
+    description: "ServeIQ Nepal is a restaurant management web application that provides various functionalities to support restaurant operations.",
+    tech: ["Postman", "Manual Testing","Playwright","Git & GitHub","Chrome DevTools"],
+    link: "https://github.com/krishna10-bot/QA-Testing",
   },
   {
     title: "Project Two",
