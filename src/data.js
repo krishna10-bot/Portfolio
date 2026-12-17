@@ -30,7 +30,6 @@ export const skills = skillGroups.flatMap((g) => g.items);
 // "What I do" cards, shown on the Home page. Rewrite these in your own words.
 export const focus = [
   { title: "Manual testing", text: "Using web apps the way a real user would, and noting what breaks or feels confusing." },
-  { title: "Bug reporting", text: "Writing clear steps to reproduce, with expected and actual results, so bugs are easy to fix." },
   { title: "API testing", text: "Checking requests and responses in Postman, and using DevTools to see what the browser sees." },
 { title: "Test Case Writing", text: "Creating test cases with steps, test data, and expected results." },
 { title: "Test Scenario Design", text: "Identifying different situations and conditions that need to be tested." },
